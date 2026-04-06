@@ -3,25 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zhutiantian-Bot 的个人主页</title>
+    <title>Zhu Tiantian | Home</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; background-color: #f4f4f9; }
-        .card { background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; max-width: 400px; width: 90%; }
-        h1 { color: #333; margin-bottom: 0.5rem; }
-        p { color: #666; }
-        .links { margin-top: 1.5rem; }
-        .btn { display: inline-block; padding: 10px 20px; background: #2ea44f; color: white; text-decoration: none; border-radius: 5px; transition: 0.3s; }
-        .btn:hover { background: #2c974b; }
+        /* TAMU 配色方案 */
+        :root {
+            --primary-color: #500000; /* Aggie Maroon */
+            --secondary-color: #333;
+            --light-grey: #f4f4f4;
+            --accent-color: #d6b382; /* Secondary Gold/Beige for accent */
+        }
+        
+        body { font-family: 'Crimson Text', serif; /* 更学术的字体 */ font-size: 1.1em; line-height: 1.6; color: #333; margin: 0; background: white; padding: 2rem; }
+        .container { max-width: 800px; margin: 0 auto; }
+        
+        /* Profile Header */
+        header { display: flex; align-items: center; border-bottom: 2px solid var(--primary-color); padding-bottom: 2rem; margin-bottom: 2rem; gap: 2rem;}
+        #profile-img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid var(--primary-color); object-fit: cover;}
+        .name-title h1 { margin: 0; color: var(--primary-color); font-size: 2.5em; }
+        .name-title p { margin: 0.2rem 0; font-style: italic; color: #666; font-size: 1.2em; }
+        
+        /* Sections */
+        h2 { border-left: 5px solid var(--accent-color); padding-left: 10px; color: var(--primary-color); margin-top: 2rem; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+        li::before { content: "▸ "; color: var(--accent-color); margin-right: 10px; }
+
+        /* Links/Icons */
+        .links a { color: var(--primary-color); text-decoration: none; border-bottom: 1px dashed transparent; margin-right: 15px; }
+        .links a:hover { border-bottom: 1px dashed var(--primary-color); }
+        
+        /* 移动端适配 */
+        @media (max-width: 600px) {
+            header { flex-direction: column; text-align: center; }
+            #profile-img { margin-bottom: 1rem; }
+        }
     </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="card">
-        <h1>你好，我是 Zhutiantian </h1>
-        <p>我的 GitHub 个人主页正在建设中...</p>
-        <p>。。。。。。</p>
-        <div class="links">
-            <a href="https://github.com/zhutiantian-bot" class="btn">关注我的 GitHub</a>
-        </div>
+    <div class="container">
+        <header>
+            <img src="https://via.placeholder.com/150x150.png?text=TAMU+Photo" id="profile-img" alt="Zhu Tiantian's Photo">
+            <div class="name-title">
+                <h1>Zhu Tiantian</h1>
+                <p>德州农工大学 (TAMU) 在读学生</p>
+                <div class="links">
+                    <a href="https://github.com/zhutiantian-bot">GitHub</a>
+                    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID">LinkedIn</a> <a href="mailto:YOUR_EMAIL@tamu.edu">Email</a> </div>
+            </div>
+        </header>
+
+        <section id="about">
+            <h2>关于我 / About Me</h2>
+            <p>这里是你的自我介绍。你可以写写你的专业、研究方向，或者你喜欢用什么技术栈来编程。</p>
+            <p>例如：目前正在进行“……”的研究。熟悉 Python, HTML/CSS, C++, 同时也对项目管理和求职（Job Seeking）充满热情。</p>
+        </section>
+
+        <section id="education">
+            <h2>教育背景 / Education</h2>
+            <ul>
+                <li><strong>德州农工大学 (Texas A&M University)</strong>, 城市名, 州名, [在读年份] - 至今<br><em>专业名称 (e.g., Computer Engineering)</em></li>
+                <li><strong>[前一所大学名称]</strong>, 城市名, 国家名, [入学年份] - [毕业年份]<br><em>学士学位</em></li>
+            </ul>
+        </section>
+        
+        <section id="skills">
+             <h2>技能 / Skills</h2>
+             <p>编程语言: [Python, C++, ...]</p>
+             <p>工具: [Git, Docker, VS Code, ...]</p>
+        </section>
     </div>
 </body>
 </html>
